@@ -8,8 +8,8 @@
 | | |
 |---|---|
 | **Education** | Computer Engineering at ENSIT (National Higher School of Engineering of Tunis), with a research master's degree in parallel |
-| **Focus** | AI and intelligent systems: LLM agents, RAG, fine-tuning, LLM guardrails |
-| **Currently** | Seeking a final-year internship (PFE) in AI / agentic systems |
+| **Focus** | AI and intelligent systems: LLM agents, RAG, fine-tuning, LLM guardrails | Cloud and Network
+| **Currently** | Seeking a final-year internship (PFE) in AI / agentic systems/ Cloud and Network |
 
 ## Featured Projects
 
