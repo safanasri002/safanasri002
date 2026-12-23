@@ -1,41 +1,63 @@
-# Hi, I'm Safa Nasri
+# Safa Nasri
 
-*I build LLM agents, then I break them. Turning coffee into prompt injections since 2026.*
+Computer Engineering Student at ENSIT (University of Tunis), New Technologies and Security option.
 
 ## About Me
 
-Computer Engineering Student at **ENSIT** (University of Tunis), New Technologies and Security option. I work where **AI meets security**: I build LLM agents and RAG systems, then I try to break them to understand how to protect them.
+I work on the security of AI systems. I build LLM agents and RAG systems, and I study how they can be attacked and protected.
 
-A few things that stand out: **SOC-Guard**, my current project, where I attack an LLM assistant for security analysts with prompt injections hidden in the logs and emails it reads, and my internship at **Talan**, where I helped build a secure citizen portal with a RAG assistant and a pipeline that flags inconsistencies in citizens' documents.
+My current project, SOC-Guard, tests an LLM assistant for security analysts against prompt injections hidden in the logs and emails it reads. During my internship at Talan, I helped build a secure citizen portal with a RAG assistant and a pipeline that flags inconsistencies in citizens' documents.
 
-Outside of that, I play CTFs with the ENSIT club and I'm usually building something on the side. Always happy to talk LLM security, trustworthy AI, or SOC tooling.
+I am a member of the ENSIT CTF club.
 
-> **Currently** seeking a final-year internship (PFE) starting in early 2027, in LLM security, trustworthy AI or AI for cybersecurity. On site or hybrid, open to relocation.
+I am seeking a final-year internship (PFE) starting in early 2027, in LLM security, trustworthy AI or AI for cybersecurity. On site or hybrid, open to relocation.
 
-## Featured Projects
+## Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| **SOC-Guard** *(in progress)* | LLM assistant for SOC analysts, attacked with indirect prompt injections hidden in logs, phishing emails and malware reports, to measure how often attacks succeed and what defences cost | LangGraph, RAG, Qwen 2.5, garak, PyRIT |
-| **CardioAgent-Ops** | An agent with a big heart: deep learning classifies heart sounds, then LLM agents write a clinical report, with guardrails for output validation and personal data masking | PyTorch, LangGraph, Qwen 2.5 (QLoRA), MLflow, Docker |
-| [**Bank fraud detection**](https://github.com/safanasri002/pfa2-ML) | Supervised and unsupervised models compared on imbalanced transactions, with the best one served as a microservice in a banking platform with OTP two-factor authentication | scikit-learn, Flask, Spring Boot |
-| **Savvily** | Personal finance assistant that knows where your money went (spoiler: food). Spending tracking, savings goals, wishlist, next-month spending forecasts and an LLM financial coach using GraphRAG | Angular, FastAPI, Qwen 2.5, Neo4j |
-| [**Ennejma Ezzahra Palace**](https://github.com/safanasri002/Ennajma_Ezzahra_palace) | First-person 3D visit of the palace in Sidi Bou Said, because not everything has to be an LLM | Unity 6, C# |
+### SOC-Guard (in progress)
 
-## Tech Stack
+LLM assistant for SOC analysts, attacked with indirect prompt injections hidden in logs, phishing emails and malware reports. The goal is to measure the attack success rate and the cost of defences.
 
-| | |
-|---|---|
-| **Security** (where I try to break things) | Prompt injection, guardrails, PII masking, OWASP, access control, VLAN and ACL |
-| **AI / ML** (where the GPU cries) | PyTorch, scikit-learn, Hugging Face, LangGraph, Qdrant, RAGAS, MLflow, Ollama |
-| **Languages** | Python, Java, C, C++, TypeScript, JavaScript, SQL |
-| **Web & Databases** | FastAPI, Flask, Spring Boot, Angular, React, PostgreSQL, MySQL, Redis, Neo4j |
-| **Tools that save my life daily** | Git, GitHub Actions, Docker, Linux, LaTeX, VS Code |
+Stack: LangGraph, RAG, Qwen 2.5, garak, PyRIT
 
-## Connect with Me
+### CardioAgent-Ops
 
-My inbox is open, and it only accepts friendly prompts.
+Platform that classifies heart sounds with deep learning, then uses LLM agents to write a clinical report. Includes guardrails for output validation and personal data masking.
 
-[Portfolio](https://safa-nasri.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/safa-nasri) · [Email](mailto:safanasri2003@gmail.com)
+Stack: PyTorch, LangGraph, Qwen 2.5 (QLoRA), MLflow, Docker
 
-**Thanks for scrolling this far. You deserve a star (or you can leave one).**
+### Bank fraud detection
+
+Supervised and unsupervised models compared on imbalanced transactions. The selected model is served as a microservice in a banking platform with OTP two-factor authentication.
+
+Stack: scikit-learn, Flask, Spring Boot
+
+Repository: https://github.com/safanasri002/pfa2-ML
+
+### Savvily
+
+Personal finance assistant with spending tracking, savings goals, monthly spending forecasts and an LLM financial coach using GraphRAG.
+
+Stack: Angular, FastAPI, Qwen 2.5, Neo4j
+
+### Ennejma Ezzahra Palace
+
+First-person 3D visit of the palace in Sidi Bou Said, Tunisia.
+
+Stack: Unity 6, C#
+
+Repository: https://github.com/safanasri002/Ennajma_Ezzahra_palace
+
+## Technical Skills
+
+- Security: prompt injection, guardrails, PII masking, OWASP, access control, VLAN and ACL
+- AI and ML: PyTorch, scikit-learn, Hugging Face, LangGraph, Qdrant, RAGAS, MLflow, Ollama
+- Languages: Python, Java, C, C++, TypeScript, JavaScript, SQL
+- Web and databases: FastAPI, Flask, Spring Boot, Angular, React, PostgreSQL, MySQL, Redis, Neo4j
+- Tools: Git, GitHub Actions, Docker, Linux, LaTeX, VS Code
+
+## Contact
+
+- Portfolio: https://safa-nasri.vercel.app/
+- LinkedIn: https://www.linkedin.com/in/safa-nasri
+- Email: safanasri2003@gmail.com
